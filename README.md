@@ -4,7 +4,7 @@
 
 **Skills:** C++ · Arduino Uno · ESP8266 · UART / I2C / SPI · PWM · interrupts · ADC · ThingSpeak
 
-**Flagship versions** (with demos and write-ups): [eeg-brain-controlled-robot](https://github.com/YOUR_GITHUB_USERNAME/eeg-brain-controlled-robot)
+**Flagship versions** (with demos and write-ups): [eeg-brain-controlled-robot](https://github.com/Sravan-tony/eeg-brain-controlled-robot)
 
 ## Projects
 
@@ -24,7 +24,7 @@ Levels: Basic → Intermediate → Advanced. Each folder has its own README.
 | [10-voice-controlled-robot](10-voice-controlled-robot/) | Voice-Controlled Robot via Bluetooth | Intermediate |
 | [11-obstacle-avoidance-robot](11-obstacle-avoidance-robot/) | Obstacle Avoidance Robot | Intermediate |
 | [12-ultrasonic-radar](12-ultrasonic-radar/) | Ultrasonic RADAR with Live Plot | Intermediate |
-| [13-brain-controlled-robot](13-brain-controlled-robot/) | Brain-Controlled Robot (EEG Attention) | Advanced | ⭐ extended in [eeg-brain-controlled-robot](https://github.com/YOUR_GITHUB_USERNAME/eeg-brain-controlled-robot)
+| [13-brain-controlled-robot](13-brain-controlled-robot/) | Brain-Controlled Robot (EEG Attention) | Advanced | ⭐ extended in [eeg-brain-controlled-robot](https://github.com/Sravan-tony/eeg-brain-controlled-robot)
 | [14-ultrasonic-distance-meter](14-ultrasonic-distance-meter/) | Ultrasonic Distance Meter | Basic |
 | [15-water-level-monitor](15-water-level-monitor/) | Water Level Detection (Internal & External ADC) | Intermediate |
 | [16-dht11-temp-humidity](16-dht11-temp-humidity/) | Temperature & Humidity with DHT11 | Basic |
