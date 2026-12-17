@@ -1,12 +1,21 @@
-# Arduino Projects
+<!-- ironman-theme -->
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2B0000,50:8B0000,100:C62828&height=120&section=header" width="100%" alt="" />
+
+<img src="https://raw.githubusercontent.com/Sravan-tony/Sravan-tony/main/assets/arc-reactor.svg" width="80" alt="Arc reactor" />
+
+<h1>Arduino Projects</h1>
 
 26 Arduino projects, from GPIO basics to robots, IoT and Li-Fi. Each folder is a standalone sketch with wiring and a parts list.
+
+</div>
 
 **Skills:** C++ · Arduino Uno · ESP8266 · UART / I2C / SPI · PWM · interrupts · ADC · ThingSpeak
 
 **Flagship versions** (with demos and write-ups): [eeg-brain-controlled-robot](https://github.com/Sravan-tony/eeg-brain-controlled-robot)
 
-## Projects
+## The armory · Projects
 
 Levels: Basic → Intermediate → Advanced. Each folder has its own README.
 
@@ -41,3 +50,9 @@ Levels: Basic → Intermediate → Advanced. Each folder has its own README.
 
 ## License
 MIT
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C62828,50:8B0000,100:2B0000&height=80&section=footer" width="100%" alt="" />
+
+</div>
